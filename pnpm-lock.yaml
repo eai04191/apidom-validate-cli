@@ -220,8 +220,8 @@ importers:
         specifier: 1.95.0
         version: 1.95.0(oxlint-tsgolint@7.0.2008)
       oxlint-config-presets:
-        specifier: 0.1.29
-        version: 0.1.29(oxlint@1.95.0(oxlint-tsgolint@7.0.2008))
+        specifier: 0.1.30
+        version: 0.1.30(oxlint@1.95.0(oxlint-tsgolint@7.0.2008))
       oxlint-tsgolint:
         specifier: 7.0.2008
         version: 7.0.2008
@@ -1902,8 +1902,8 @@ packages:
       vite-plus:
         optional: true
 
-  oxlint-config-presets@0.1.29:
-    resolution: {integrity: sha512-92GKBgkO4F1XgjqoCju1jQW6VF+ER+E5kdEtBRugA2Lv9gpKE/XXaQ2sriXDjxN55W8e0s5tfHGphjsey3DSoA==}
+  oxlint-config-presets@0.1.30:
+    resolution: {integrity: sha512-XeWvFTSe/5bWJz2IuigT2rKx4LcmpYos1CVIwTLObpkIFfr7YEqAbReHKRSQWpKe7VBifKTExApbkSsqYVm/Gw==}
     peerDependencies:
       oxlint: '>=0.15.0'
     peerDependenciesMeta:
@@ -4167,7 +4167,7 @@ snapshots:
       '@oxfmt/binding-win32-ia32-msvc': 0.80.0
       '@oxfmt/binding-win32-x64-msvc': 0.80.0
 
-  oxlint-config-presets@0.1.29(oxlint@1.95.0(oxlint-tsgolint@7.0.2008)):
+  oxlint-config-presets@0.1.30(oxlint@1.95.0(oxlint-tsgolint@7.0.2008)):
     optionalDependencies:
       oxlint: 1.95.0(oxlint-tsgolint@7.0.2008)
 
