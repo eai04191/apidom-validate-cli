@@ -44,7 +44,7 @@
     "devDependencies": {
         "@semantic-release/exec": "7.1.0",
         "@tsconfig/strictest": "2.0.9",
-        "@types/node": "22.20.7",
+        "@types/node": "22.20.8",
         "npm-run-all2": "9.1.0",
         "oxfmt": "0.82.0",
         "oxlint": "1.97.0",
