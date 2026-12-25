@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@swagger-api/apidom-ls':
-        specifier: 1.15.0
-        version: 1.15.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+        specifier: 1.16.0
+        version: 1.16.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       chalk:
         specifier: 6.0.1
         version: 6.0.1
@@ -680,6 +680,9 @@ packages:
   '@swagger-api/apidom-ast@1.16.0':
     resolution: {integrity: sha512-Zo46zvSqBemRf6Wju0L2bvp9V+MZEVwZiedcLVcBTyHlfWZimN8/+XZ/l1tRzhW8I932vxnLgh6b9GseeDiwQA==}
 
+  '@swagger-api/apidom-converter@1.16.0':
+    resolution: {integrity: sha512-9jCcRn04GiCZzW4Rv4e9qPyjiseGvAIEHp/ZOtGkQPh5htRtk5GxHwQLaojjbPEg6KA3yhcRQGCHDozihfWfzg==}
+
   '@swagger-api/apidom-core@1.16.0':
     resolution: {integrity: sha512-7Y9iiFtdwxq2YKdKHJxPYPxEmd8sDKpTg61PcvjX9fisWeAOsjxaTfu5xGpOloyJ3fZIRkNDhgIOwU3OJpBHmw==}
 
@@ -692,8 +695,8 @@ packages:
   '@swagger-api/apidom-json-pointer@1.16.0':
     resolution: {integrity: sha512-+h4ZWsOlDQfQKjOX/kiToyKHG81lrlLdzExpTDEjP8sCKBIKnOj4JnEGWWya2LltddhxLQLkIw3ECP1Sv1TYEA==}
 
-  '@swagger-api/apidom-ls@1.15.0':
-    resolution: {integrity: sha512-zwL1BX2tqj0Ec3a3kteHk9l4fzg8Or0/c4XhTYj8gCPG/Yl6qRBY9jUphvIdgPwBJ9Ubhdd57u2f07J25PHlRg==}
+  '@swagger-api/apidom-ls@1.16.0':
+    resolution: {integrity: sha512-uZuvi+1WGP2EbYDmOznOurWjDUczAuFXkNe7DwebFiAJ6Rtd4vZnQh95ebQluPkAiTT5dFDQgwnw3DHOQFGtaw==}
 
   '@swagger-api/apidom-ns-a2a-1@1.16.0':
     resolution: {integrity: sha512-BHf0MzaC0dSW2g8hxMyI1nO4L1DFbgVG+XYMZtWg+rEX0ilnfnqgjjjSS7tufkwfW6KyXERCLp4+LSDYNFo87w==}
@@ -806,8 +809,8 @@ packages:
   '@swagger-api/apidom-parser@1.16.0':
     resolution: {integrity: sha512-zOlAYKpLUHZLNx/YGJatWQbQNBFbJt07hilmTP5pssuMFx79tJMCbB1E9IkxQ5zGCT+d6ouevM1fi25cct5b2g==}
 
-  '@swagger-api/apidom-reference@1.15.0':
-    resolution: {integrity: sha512-tod1U4BDvmk0ET5Q509XF+LxA9lagjX0OxpxNdmdJiPxq8C8R5XYN8l744tANLuc3c83m09slOHfeCIG9f8P1w==}
+  '@swagger-api/apidom-reference@1.16.0':
+    resolution: {integrity: sha512-tLPGmQbOpz7OR+NG1q/1WCHcb3WRzo/07FMxSWyAAVOmEwWe9DUJUruOTCuix7h6M51XlvlTTFudYxMxElapCA==}
 
   '@swaggerexpert/json-pointer@2.10.2':
     resolution: {integrity: sha512-qMx1nOrzoB+PF+pzb26Q4Tc2sOlrx9Ba2UBNX9hB31Omrq+QoZ2Gly0KLrQWw4Of1AQ4J9lnD+XOdwOdcdXqqw==}
@@ -2808,6 +2811,20 @@ snapshots:
       ramda-adjunct: 5.1.0(ramda@0.30.1)
       unraw: 3.0.0
 
+  '@swagger-api/apidom-converter@1.16.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
+    dependencies:
+      '@babel/runtime-corejs3': 7.29.17
+      '@swagger-api/apidom-core': 1.16.0
+      '@swagger-api/apidom-error': 1.16.0
+      '@swagger-api/apidom-json-pointer': 1.16.0
+      '@swagger-api/apidom-ns-json-schema-2020-12': 1.16.0
+      '@swagger-api/apidom-ns-openapi-3-0': 1.16.0
+      '@swagger-api/apidom-ns-openapi-3-1': 1.16.0
+      '@swagger-api/apidom-reference': 1.16.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+    transitivePeerDependencies:
+      - debug
+      - supports-color
+
   '@swagger-api/apidom-core@1.16.0':
     dependencies:
       '@babel/runtime-corejs3': 7.29.17
@@ -2839,9 +2856,10 @@ snapshots:
       '@swagger-api/apidom-error': 1.16.0
       '@swaggerexpert/json-pointer': 2.10.2
 
-  '@swagger-api/apidom-ls@1.15.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@swagger-api/apidom-ls@1.16.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
       '@babel/runtime-corejs3': 7.29.17
+      '@swagger-api/apidom-converter': 1.16.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       '@swagger-api/apidom-core': 1.16.0
       '@swagger-api/apidom-json-path': 1.16.0
       '@swagger-api/apidom-json-pointer': 1.16.0
@@ -2874,7 +2892,7 @@ snapshots:
       '@swagger-api/apidom-parser-adapter-openapi-yaml-3-1': 1.16.0
       '@swagger-api/apidom-parser-adapter-openapi-yaml-3-2': 1.16.0
       '@swagger-api/apidom-parser-adapter-yaml-1-2': 1.16.0
-      '@swagger-api/apidom-reference': 1.15.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+      '@swagger-api/apidom-reference': 1.16.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       '@types/ramda': 0.30.2
       openapi-path-templating: 2.3.0
       ramda: 0.30.1
@@ -3284,7 +3302,7 @@ snapshots:
       ramda: 0.30.1
       ramda-adjunct: 5.1.0(ramda@0.30.1)
 
-  '@swagger-api/apidom-reference@1.15.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@swagger-api/apidom-reference@1.16.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
       '@babel/runtime-corejs3': 7.29.17
       '@swagger-api/apidom-core': 1.16.0
